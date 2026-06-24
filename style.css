@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+}
+
+.calculator{
+    width:360px;
+    background:white;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.calculator h2{
+    text-align:center;
+    margin-bottom:15px;
+    color:#444;
+}
+
+#display{
+    width:100%;
+    height:70px;
+    border:none;
+    outline:none;
+    background:#f3f4f6;
+    border-radius:15px;
+    font-size:2rem;
+    text-align:right;
+    padding:15px;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+}
+
+button{
+    height:60px;
+    border:none;
+    border-radius:15px;
+    font-size:1.2rem;
+    cursor:pointer;
+    background:#f3f4f6;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.operator{
+    background:#6c63ff;
+    color:white;
+}
+
+.special{
+    background:#ff6b6b;
+    color:white;
+}
+
+.equal{
+    background:#00b894;
+    color:white;
+    grid-row:span 2;
+    height:132px;
+}
+
+.zero{
+    grid-column:span 2;
+}
+
+@media(max-width:400px){
+
+    .calculator{
+        width:95%;
+    }
+
+}
